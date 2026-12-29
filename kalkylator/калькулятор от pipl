@@ -1,0 +1,27 @@
+print("=== Калькулятор ===")
+
+try:
+    a = float(input("Первое число: "))
+except ValueError:
+    print("Ошибка: первое число введено неправильно")
+else:
+    op = input("Знак (+, -, *, /, **): ")
+
+    if op not in ("+", "-", "*", "/", "**"):
+        print("Ошибка: такая операция не поддерживается")
+    else:
+        try:
+            b = float(input("Второе число: "))
+        except ValueError:
+            print("Ошибка: второе число введено неправильно")
+        else:
+            if op == "+":
+               print(a+b)
+            elif op == "-":
+                 print(a-b)
+            elif op == "*":
+                 print(a*b)
+            elif op == "/":
+                 print(a/b)
+            elif op == "**":
+                 print(a ** b)
